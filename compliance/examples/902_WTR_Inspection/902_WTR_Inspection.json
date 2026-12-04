@@ -1,0 +1,41 @@
+{
+  "job": "902-WTR-INSPECTION",
+  "customer": "Example Homeowner 3 (fictional test job)",
+  "loss_type": "WTR",
+  "billing_mode": "insurance",
+  "start_date": "2026-11-19",
+  "claim": {
+    "carrier": "Example Mutual",
+    "claim_number": "EX-0003",
+    "adjuster": "C. Adjuster",
+    "reported_date": "2026-11-19",
+    "acknowledged_date": "2026-11-20",
+    "proof_of_loss_date": null,
+    "mitigation_scope_sent": {"date": "2026-11-19", "method": "email", "to": "C. Adjuster"},
+    "mitigation_scope_response": {"date": "2026-11-24", "result": "approved", "reason_given": null, "itemized_disallowed": null},
+    "decision_date": null,
+    "decision": null,
+    "denial_in_writing": null,
+    "policy_provision_cited": null,
+    "status_notices": [],
+    "claim_file_requested": null,
+    "claim_file_received": null,
+    "withheld_items_disclosed": null,
+    "carrier_cut_by_price_list": false,
+    "pricing_data_requested": null,
+    "pricing_data_received": null,
+    "carrier_inspection_date": "2026-12-02",
+    "permanent_work_started": "2026-11-30",
+    "permanent_repair_approval_written": null,
+    "communications": [
+      {"date": "2026-11-19", "direction": "out", "contact": "C. Adjuster", "method": "email",
+       "subject": "Mitigation scope", "response_expected": true, "response_date": "2026-11-24"},
+      {"date": "2026-11-24", "direction": "in", "contact": "C. Adjuster", "method": "email",
+       "subject": "Mitigation scope approved", "response_expected": false},
+      {"date": "2026-11-25", "direction": "out", "contact": "C. Adjuster", "method": "phone",
+       "subject": "Request rebuild inspection date", "response_expected": true, "response_date": "2026-11-26"},
+      {"date": "2026-11-26", "direction": "in", "contact": "C. Adjuster", "method": "phone",
+       "subject": "Inspection set for 2026-12-02 (verbal OK to start drywall, nothing in writing)", "response_expected": false}
+    ]
+  }
+}
